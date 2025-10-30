@@ -1,0 +1,5 @@
+{
+  "name": "Anexo ICE Calculator",
+  "description": "A web application to simulate and calculate the data required for the 'Anexo de Información de Ventas e Importaciones de productos gravados con ICE' (Anexo ICE) for alcoholic beverages.",
+  "requestFramePermissions": []
+}
